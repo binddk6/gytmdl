@@ -5,3 +5,6 @@ __pycache__
 !pyproject.toml
 !README.md
 !requirements.txt
+!src
+!package.json
+!package-lock.json

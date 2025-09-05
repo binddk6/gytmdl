@@ -1,0 +1,25 @@
+{
+    "name": "gytmdl-js",
+    "version": "0.1.0",
+    "description": "JavaScript port of gytmdl – download and tag YouTube Music tracks from the CLI.",
+    "bin": {
+        "gytmdl-js": "src/index.js"
+    },
+    "type": "module",
+    "scripts": {
+        "start": "node src/index.js"
+    },
+    "dependencies": {
+        "axios": "^1.6.8",
+        "chalk": "^5.3.0",
+        "ffmpeg-static": "^5.1.0",
+        "inquirer": "^9.1.5",
+        "lrc-utils": "^1.2.4",
+        "music-metadata": "^7.14.0",
+        "node-id3": "^0.2.6",
+        "sharp": "^0.33.2",
+        "yargs": "^17.7.2",
+        "youtube-dl-exec": "^2.3.3",
+        "ytmusic-api": "^5.3.0"
+    }
+}
