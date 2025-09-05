@@ -1,7 +1,0 @@
-click
-colorama
-inquirerpy
-mutagen
-pillow
-yt-dlp
-ytmusicapi
